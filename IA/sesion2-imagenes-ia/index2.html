@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de personajes</title>
+</head>
+
+<body>
+    <h1>Ejercicio 2 · Generador de personajes</h1>
+    <form id="formPersonaje">
+        <label> Personaje:
+            <input id="personaje" value="bibliotecaria amable">
+        </label>
+        <br><br>
+        <label>Lugar:<input id="lugar" value="biblioteca de pueblo">
+        </label>
+        <br><br>
+        <label>Estilo:
+            <select id="estilo">
+                <option value="ilustración 2D"> Ilustración 2D </option>
+                <option value="cartoon"> Cartoon </option>
+                <option value="acuarela"> Acuarela </option>
+                <option value="pixel art"> Pixel art </option>
+            </select>
+        </label>
+        <br><br>
+        <button type="submit">
+            Generar personaje
+        </button>
+    </form>
+    <p id="estado"></p>
+    <h3>Prompt enviado</h3>
+    <pre id="promptMostrado"></pre>
+    <img id="imagen" alt="Personaje generado" style="max-width: 500px;">
+    <script src="app2.js"></script>
+</body>
+
+</html>

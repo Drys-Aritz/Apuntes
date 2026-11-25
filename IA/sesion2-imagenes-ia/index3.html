@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Galería de objetos</title>
+    <style>
+        #galeria {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .recurso {
+            width: 220px;
+            border: 1px solid #ccc;
+            padding: 10px;
+        }
+
+        .recurso img {
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Ejercicio 3 · Objetos del juego</h1>
+    <form id="formObjeto">
+        <label> Objeto:
+            <select id="objeto">
+                <option>superheroe</option>
+                <option>moustro</option>
+                <option>ser mitologico</option>
+                <option>dinosaurio</option>
+                <option>insecto</option>
+                <option>titan</option>
+            </select>
+        </label>
+        <button type="submit">
+            Generar
+        </button>
+    </form>
+    <p id="estado"></p>
+    <div id="galeria"></div>
+    <script src="app3.js"></script>
+</body>
+
+</html>
