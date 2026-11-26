@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contador con Vue</title>
+</head>
+<body>
+  <div id="app">
+    <h1>Contador con Vue</h1>
+    <p>Contador: {{ contador }}</p>
+    <p>Doble: {{ contador * 2 }}</p>
+    <button @click="incrementar">Incrementar</button>
+  </div>
+
+  <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+  <script>
+    const { createApp, ref } = Vue;
+
+    createApp({
+      setup() {
+        const contador = ref(0);
+
+        function incrementar() {
+          contador.value++;
+        }
+
+        return { contador, incrementar };
+      }
+    }).mount('#app');
+  </script>
+</body>
+</html>
