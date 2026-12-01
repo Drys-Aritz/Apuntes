@@ -1,20 +1,19 @@
 {
-  "name": "my-project",
+  "name": "ejerciciolandingpage",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "tsc && vite build",
     "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",
-    "tailwindcss": "^4.3.5",
-    "vue": "^3.5.44"
-  },
-  "devDependencies": {
-    "@vitejs/plugin-vue": "^6.0.10",
-    "vite": "^8.3.6"
+    "tailwindcss": "^4.3.5"
   }
 }

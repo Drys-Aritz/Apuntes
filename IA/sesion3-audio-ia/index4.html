@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pregunta educativa</title>
+</head>
+<body>
+<form id="formPregunta">
+    <label>Tema:
+        <input id="tema" value="animales">
+    </label>
+    <button type="submit">Generar pregunta</button>
+</form>
+<p id="estado"></p>
+<h2 id="pregunta"></h2>
+<div id="opciones"></div>
+<button id="escuchar" type="button" hidden>
+    Escuchar pregunta
+</button>
+<audio id="audio" controls></audio>
+<script src="app4.js"></script>
+</body>
+</html>
